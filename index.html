@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>薪跳 - 上班时间财富可视化器</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="container">
+    <div id="mainDisplay">
+      <div class="money-counter">
+        <span class="currency-symbol">￥</span>
+        <span id="amount">0.00</span>
+      </div>
+      
+      <!-- 工作统计面板 -->
+      <div class="stats-panel">
+        <div class="stat-item">
+          <div class="stat-label">工作时长</div>
+          <div class="stat-value" id="workTime">0小时0分钟</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-label">今日效率</div>
+          <div class="stat-value" id="efficiency">0%</div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-label">今日目标</div>
+          <div class="stat-value" id="dailyTarget">￥0.00</div>
+        </div>
+      </div>
+      
+      <button id="bossKey" class="boss-btn">❗ 紧急模式</button>
+    </div>
+    
+    <div id="workDisplay" class="hidden">
+      <div class="fake-editor">
+        <pre># 项目进度报告
+
+- [✔] 完成Q3财务分析
+- [ ] 准备部门会议材料
+- [ ] 更新客户需求文档</pre>
+      </div>
+    </div>
+  </div>
+  
+  <script src="./main.js"></script>
+  <script src="./animation.js"></script>
+</body>
+</html>
